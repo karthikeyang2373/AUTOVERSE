@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#080a0e" />
+    <meta name="description" content="AUTOVERSE — Explore the world's cars and motorcycles in an immersive 3D studio." />
+    <title>AUTOVERSE — The Automotive Universe</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#"><span class="brand-mark">A</span><span>AUTO<span class="brand-light">VERSE</span></span></a>
+        <nav><a href="#studio">3D STUDIO</a><a href="#explore">EXPLORE</a><a href="#about">ABOUT</a></nav>
+        <a class="top-cta" href="#explore">DISCOVER VEHICLES <span>↗</span></a>
+      </header>
+      <main>
+        <section class="hero" id="studio">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="pulse"></span> THE GLOBAL AUTOMOTIVE UNIVERSE</p>
+            <h1>DRIVE THE<br/><em>EXTRAORDINARY.</em></h1>
+            <p class="hero-desc">A new dimension of automotive discovery. Explore iconic machines, inspect the details and find your next obsession.</p>
+            <div class="hero-actions"><a class="primary-btn" href="#explore">EXPLORE THE COLLECTION <span>↗</span></a><button class="text-btn" id="spinBtn">↻ &nbsp; ROTATE VEHICLE</button></div>
+            <div class="hero-meta"><div><strong>01</strong><span>IMMERSIVE 3D</span></div><div><strong>GLOBAL</strong><span>VEHICLE INDEX</span></div><div><strong>∞</strong><span>WAYS TO EXPLORE</span></div></div>
+          </div>
+          <div class="studio-wrap">
+            <div class="studio-label"><span>LIVE 3D STUDIO</span><span>INTERACTIVE / 001</span></div>
+            <div id="vehicle-canvas" aria-label="Interactive 3D vehicle preview"></div>
+            <div class="studio-bottom"><span>CONCEPT PERFORMANCE / SERIES 01</span><span>DRAG TO ORBIT · SCROLL TO ZOOM</span></div>
+            <div class="studio-glow"></div>
+          </div>
+          <div class="hero-index">AUTOMOTIVE CULTURE, REIMAGINED — EST. 2026</div>
+        </section>
+        <section class="ticker"><div>DESIGN <b>✳</b> ENGINEERING <b>✳</b> PERFORMANCE <b>✳</b> INNOVATION <b>✳</b> FREEDOM <b>✳</b> DESIGN <b>✳</b> ENGINEERING <b>✳</b> PERFORMANCE <b>✳</b></div></section>
+        <section class="explore section-pad" id="explore">
+          <div class="section-head"><div><p class="eyebrow">THE COLLECTION / 001</p><h2>FIND YOUR <em>DRIVE.</em></h2></div><p class="section-note">A curated starting collection. Vehicle specifications and prices are illustrative demo data until connected to verified regional sources.</p></div>
+          <div class="filters"><div class="filter-tabs"><button class="filter active" data-kind="all">ALL VEHICLES</button><button class="filter" data-kind="car">CARS</button><button class="filter" data-kind="bike">MOTORCYCLES</button></div><label class="search-box">⌕ <input id="searchInput" placeholder="Search brand or model..." /></label></div>
+          <div class="vehicle-grid" id="vehicleGrid"></div>
+          <p class="data-note">ⓘ Demo catalogue only. Prices are sample values, not live quotations. Verify specifications and availability with the manufacturer or authorised dealer.</p>
+        </section>
+        <section class="manifesto" id="about"><p class="eyebrow">MORE THAN A MACHINE</p><h2>BUILT FOR THE<br/><em>ONES WHO WONDER.</em></h2><p>From everyday icons to engineering masterpieces, AUTOVERSE brings the world of mobility into one place.</p></section>
+      </main>
+      <footer><a class="brand" href="#"><span class="brand-mark">A</span><span>AUTO<span class="brand-light">VERSE</span></span></a><span>© 2026 AUTOVERSE. INDEPENDENT CONCEPT PROJECT.</span><a href="#studio">BACK TO TOP ↑</a></footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
